@@ -38,31 +38,29 @@ This is a .NET Core application built following the Clean Architecture principle
 
   Clone the repository:
 
-
-  git clone https://github.com/saharakbari/Auth-JWT-App.git
+    git clone https://github.com/saharakbari/Auth-JWT-App.git
 
   Configure database connection:
 
-  Update the connection string in appsettings.json.
+    Update the connection string in appsettings.json.
 
   Apply migrations to create/update database schema:
 
-  Add-Migration InitialCreate
+    Add-Migration InitialCreate
 
-  Update-Database
-
+    Update-Database
 
   Run the API project:
 
-  dotnet run --project src/Presentation
+    dotnet run --project src/api
 
   Access Swagger UI:
   
-  Navigate to https://localhost:{port}/swagger in your browser to explore the API endpoints.
+    Navigate to https://localhost:{port}/swagger in your browser to explore the API endpoints.
 
   Run unit tests:
 
-  dotnet test
+    dotnet test
   
 ## 📁 Project Structure (Example)
 
